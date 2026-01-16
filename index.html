@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Keylogger Research & Awareness - Technical analysis and mitigation strategies.">
+    <title>Keylogger Research | Public Disclosure</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="nav-container">
+            <div class="logo">SEC_RESEARCH://KEYLOGGER</div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#viewer">View Report</a></li>
+                <li><a href="#download">Download</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="hero" class="hero-section">
+        <div class="container">
+            <h1 class="glitch" data-text="KEYLOGGER RESEARCH">KEYLOGGER RESEARCH</h1>
+            <p class="subtitle">An in-depth analysis of keystroke logging technologies, hardware implants, and defensive
+                awareness. Published for educational research.</p>
+            <div class="hero-meta">
+                <span>Researcher: <strong>NIKHIL MANVI</strong></span>
+                <span class="separator">|</span>
+                <span>Topic: <strong>Cyber Security & Privacy</strong></span>
+            </div>
+            <a href="#viewer" class="btn primary-btn">Access Full Report</a>
+        </div>
+    </header>
+
+    <!-- Info Section (Keylogger Types) -->
+    <section id="info" class="info-section">
+        <div class="container">
+            <h2 class="section-title">Research Overview</h2>
+            <div class="grid-layout">
+                <div class="card">
+                    <div class="card-icon">💻</div>
+                    <h3>Software Logs</h3>
+                    <p>OS-level hooks and kernel rootkits that capture data silenty from the system input queue.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🔌</div>
+                    <h3>Hardware Implants</h3>
+                    <p>Physical devices connected to USB or PS/2 ports to intercept signals before processing.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon">🛡️</div>
+                    <h3>Mitigation</h3>
+                    <p>Techniques like multi-factor authentication and hardware security keys for prevention.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Report Viewer Section -->
+    <section id="viewer" class="viewer-section">
+        <div class="container">
+            <h2 class="section-title">Online Report Viewer</h2>
+            <div class="pdf-wrapper">
+                <iframe id="report-iframe" src="report.pdf" title="Cyber Security Report View">
+                </iframe>
+                <div id="mobile-pdf-fallback" class="mobile-only">
+                    <div class="fallback-content">
+                        <div class="fallback-icon">📄</div>
+                        <p>PDF Preview is limited on mobile devices.</p>
+                        <a href="report.pdf" target="_blank" class="btn primary-btn">Open Full Report</a>
+                    </div>
+                </div>
+            </div>
+            <div class="viewer-footer">
+                <p class="desktop-only">Not loading? <a href="report.pdf" target="_blank">Open PDF in a new
+                        tab</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section id="download" class="download-section">
+        <div class="container">
+            <div class="download-card">
+                <h3>Offline Access</h3>
+                <p>Download the full research paper in PDF format for offline reading and archival.</p>
+                <a href="report.pdf" download class="btn secondary-btn">
+                    <svg class="icon" viewBox="0 0 24 24">
+                        <path d="M19 9h-4V3H9v6H5l7 7 7-7zM5 18v2h14v-2H5z" />
+                    </svg>
+                    Download PDF
+                </a>
+                <div class="disclaimer">
+                    <p><strong>NOTICE:</strong> This report is published for educational and ethical purposes only.
+                        Unauthorized use of information contained herein for malicious activities is strictly
+                        prohibited.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About the Author</h2>
+            <div class="about-content">
+                <div class="bio">
+                    <p>I am a security researcher focused on identifying vulnerabilities and promoting best practices in
+                        cyber security. My interests include web security, CTFs, and automated threat detection.</p>
+                </div>
+                <div class="interests">
+                    <h4>Core Competencies</h4>
+                    <ul>
+                        <li>Vulnerability Assessment</li>
+                        <li>Network Security</li>
+                        <li>Application Security</li>
+                        <li>Ethical Hacking</li>
+                    </ul>
+                </div>
+                <div class="contact">
+                    <h4>Connect</h4>
+                    <div class="social-links">
+                        <a href="#" target="_blank">GitHub</a>
+                        <a href="mailto:placeholder@email.com">Email</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 NIKHIL MANVI. All rights reserved.</p>
+            <p class="ethics-disclaimer">This report is published for educational and ethical purposes only.</p>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button id="back-to-top" title="Go to top">
+        <span>&uarr;</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
